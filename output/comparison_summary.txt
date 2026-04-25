@@ -1,0 +1,22 @@
+Model Comparison Summary
+========================
+
+      model  accuracy_mean  accuracy_std  precision_mean  precision_std  recall_mean  recall_std  f1_mean   f1_std  pr_auc_mean  pr_auc_std
+      Dummy       0.836389      0.000556        0.000000       0.000000     0.000000    0.000000 0.000000 0.000000     0.163611    0.000556
+ LR_default       0.854167      0.006334        0.713508       0.088716     0.195219    0.031552 0.303163 0.034254     0.465613    0.015835
+LR_balanced       0.707500      0.015331        0.320913       0.015107     0.702810    0.024419 0.440420 0.016560     0.462957    0.016348
+  DT_depth5       0.857222      0.006419        0.644447       0.038445     0.285180    0.044748 0.393519 0.044538     0.449628    0.027493
+ RF_default       0.861111      0.004730        0.734065       0.042749     0.239403    0.034579 0.359257 0.039426     0.513682    0.033541
+RF_balanced       0.808611      0.017019        0.426716       0.035564     0.472012    0.015513 0.447513 0.024179     0.470732    0.039854
+
+Best model by PR-AUC: RF_default
+
+Threshold Recommendation
+========================
+Chosen threshold: 0.70
+Precision: 0.778
+Recall: 0.048
+F1: 0.090
+Expected monthly alerts: 100
+
+This threshold satisfies Petra Telecom's capacity constraint of contacting at most 150 customers per month while maximizing recall.
